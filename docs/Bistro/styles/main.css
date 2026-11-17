@@ -16,29 +16,35 @@ a {
     text-decoration: none;
     color: #242323;
 }
+
 #bookingContainer {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
-#unreleased{
+
+#unreleased {
     text-align: center;
     font-style: italic;
 }
+
 #topBar {
     border-block: 10px solid #1a535c;
     background-color: #3fbdce;
     color: #fff;
     padding: 20px;
 }
-#topBar header{
+
+#topBar header {
     display: flex;
     align-items: center;
 }
-#topBar header img{
-    inline-size: 6em;
+
+#topBar header img {
+    inline-size: 5em;
 }
-#topBar nav ul{
+
+#topBar nav ul {
     display: flex;
     justify-content: space-evenly;
 }
@@ -56,6 +62,7 @@ a {
     font-size: 1.2em;
     font-weight: bold;
 }
+
 #topBar h1 {
     font-size: 1.75em;
 }
@@ -82,19 +89,19 @@ main {
 }
 
 main a {
-    border-block-end: 3px solid #F7BF50;
+    border-block-end: 3px solid #d1852e;
 }
 
 section {
     margin-block-end: 3em;
 }
 
-.card > div {
+.card>div {
     border-inline-start: 10px solid #1587f1;
     padding-inline-start: 20px;
 }
 
-.accentBorder { 
+.accentBorder {
     border: 10px solid #163369;
     box-shadow: 10px 10px 0px 0px #000;
     padding: 20px;
@@ -113,73 +120,89 @@ img {
     container-type: inline-size;
     container-name: card;
 }
-nav ul{
+
+nav ul {
     padding-inline: none;
     list-style-type: none;
-} 
+}
 
 @container card (min-width: 700px) {
     .card img {
         inline-size: calc(40cqi - 40px);
     }
 
-    .card > div {
+    .card>div {
         display: flex;
         flex-direction: row;
         gap: 20px;
     }
+
     .card h2 {
         margin-block-start: 0;
     }
 }
-@media (max-width: 768px){
+
+@media (max-width: 768px) {
+    #topBar{
+        justify-content: flex-start;
+        padding: 10px;
+    }
     #topBar nav {
-        gap: 10px;
+        
         align-items: center;
         justify-content: space-between;
     }
-    main{
+
+    main {
         inline-size: 90vi;
         padding: 20px;
     }
-    .columns{
-        display:grid;
+
+    .columns {
+        display: grid;
         grid-template-columns: 1fr;
-        gap: 30px; 
-    }    
-    footer ul{
-        
+        gap: 30px;
+    }
+
+    footer ul {
+
         padding: 20px;
     }
 }
-@media (min-width: 992px){
-    #topBar{
+
+@media (min-width: 992px) {
+    #topBar {
         display: flex;
         align-items: center;
         justify-content: space-between;
     }
+
     #topBar nav {
         inline-size: 55vi;
     }
-    .columns{
-        display:grid;
+    .columns {
+        display: grid;
         grid-template-columns: 1fr 1fr 1fr;
-        gap: 30px; 
+        gap: 30px;
     }
-    main{
+
+    main {
         inline-size: 80vi;
         border-block-end: 3px solid #1587f1;
         padding: 20px;
         margin-inline: auto;
     }
-    footer > div{
+
+    footer>div {
         display: flex;
         justify-content: space-evenly;
     }
+
     footer nav {
         text-align: left;
 
     }
+
     footer address {
         text-align: right;
     }
