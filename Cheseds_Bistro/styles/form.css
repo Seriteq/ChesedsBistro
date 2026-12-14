@@ -1,0 +1,40 @@
+form {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    padding-top: 55px;
+    padding-bottom: 40px;
+    gap: 10px;
+    textarea {
+        background-color: #d8d0c6;
+        font-size: 1.2em;
+    }
+}
+fieldset,
+select {
+    grid-column-start: 2;
+    border-width: 3px;
+    margin: 3px;
+}
+
+input,
+select,
+textarea,
+fieldset {
+    max-inline-size: fit-content;
+    border-radius: 6px;
+    max-height: 300px;
+}
+
+select{
+    width: 140px;
+}
+
+input[type="submit"], 
+input[type="reset"] {
+    background-color: rgba(153, 231, 250, 0.548);
+    padding: 7px;
+}
+section{
+    border: black 1px solid;
+    border-radius: 5px;
+}
