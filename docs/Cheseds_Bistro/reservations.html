@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chesed's Coffee - reservations</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/form.css">
+</head>
+
+<body>
+    <div id="topBar">
+        <header>
+            <img src="images/logo.png" alt="Chesed's Coffee logo">
+            <div>
+                <h1>Chesed's Coffee</h1>
+                <h2>A Cozy Coffee Corner For Those Who Want A Moment Of Rest</h2>
+            </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li id="extra"><a href="hours.html">Open Hours</a></li>
+                <li id="extra"><a href="staff.html">Our Reviews</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main>
+        <div class="accentBorder">
+            <h1>Reserve Your Spot</h1>
+            <p>Ready to enjoy some delicious coffee?
+                Reserving yourself a spot is easy! Fill out the form below to reserve your
+                spot at one of our locations. Our staff will get back to you promptly to
+                confirm your booking and provide any additional information you may need.
+            </p>
+            <section>
+                <form method="post" action="#" id="reserved">
+                    <label for="name">*Full name:</label>
+                    <input type="text" id="name" name="name" maxlength="30" placeholder="John Smith" required>
+                    <label for="email">*Email:</label>
+                    <input id="email" name="email" type="email" maxlength="60" size="60"
+                        placeholder="johnsmith@gmail.com" required>
+                    <label for="phone">*Phone Number:</label>
+                    <input id="phone" name="phone" type="text" maxlength="14" size="10" placeholder="(111) 222-3333">
+
+                    <select name="location" id="location">
+                        <option value="eat-in">Eat Here</option>
+                        <option value="take-out">Take Home</option>
+                    </select>
+
+                    <fieldset>
+                        <legend>*Choose your table location</legend>
+                        <input id="roundTable" name="table" value="roundTable" type="radio" required>
+                        <label for="roundTable">Round table</label>
+                        <input id="windowTable" name="table" value="windowTable" type="radio">
+                        <label for="windowTable">Window Seat table</label>
+                        <input id="barTable" name="table" value="barTable" type="radio">
+                        <label for="barTable">Bar Stool Table</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Allergies</legend>
+                        <input id="peanut" name="peanut" value="peanut" type="checkbox">
+                        <label for="peanut">Peanut allergy</label>
+                        <input id="lactose" name="lactose" value="lactose" type="checkbox">
+                        <label for="lactose">Lactose Allergy</label>
+                        <input id="egg" name="egg" value="egg" type="checkbox">
+                        <label for="egg">Eggs</label>
+                        <input id="none" name="none" value="none" type="checkbox" checked>
+                        <label for="none">None</label>
+                    </fieldset>
+                    <label for="information">Additional information</label>
+                    <textarea id="information" name="information" rows="4" cols="40"></textarea>
+
+                   
+                </form>
+            </section> 
+            <input type="submit" value="Reserve" form="reserved">
+            <input type="reset" value="Clear" form="reserved">
+        </div>
+
+
+    </main>
+    <footer>
+        <div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="hours.html">Open Hours</a></li>
+                    <li><a href="staff.html">Our Reviews</a></li>
+                </ul>
+            </nav>
+            <address>
+                <p>
+                    325, boul. de la Cité-des-Jeunes<br>
+                    Gatineau, QC<br>
+                    Canada<br>
+                    J8Y 6T3
+                </p>
+                <a href="tel:8193737723">(819) 373-7723</a><br>
+                <a href="mailto:info@chesedsbistro.ca">info@chesedscoffee.ca</a>
+            </address>
+        </div>
+        <small>
+            Copyright &copy; 2026, Chesed's Coffee.
+        </small>
+    </footer>
+</body>
+
+</html>
